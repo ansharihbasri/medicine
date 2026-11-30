@@ -13,6 +13,266 @@ summary obat anak
 - [ ] rani
 - [ ] ondan -> anak 0.1-0.2 mg/kg/IV dosis maks 8mg/kali
 ## mata
+### mediko
+- mata merah vs ngga
+	- merah = anterior segmen
+	- ngga = posterior segmen
+- visus turun vs ngga
+	- medan refraksi = visus turun
+	- bukan = visus biasa
+- kelenjar air mata = lakrimal
+	- di superior lateral
+	- disalurkan via secretory ducts
+	- didrainase via duktus ada bagian inferior dan superior kanalikulus -> dibuang ke rongga mulut
+- kelenjar sebasea
+	- deket bulu mata, di ujung/eksterna = zeis moll
+		- fungsi:
+			- zeiss = menghasilkan minyak
+			- moll = air/keringat
+	- di tarsus di dalem
+		- meibomian = menghasilkan minyak tp bercampur air mata biar ga gampang nguap.
+#### kelainan kelenjar air mata
+- dakrioadenitis
+	- kelenjar
+	- peradangan pada kelenjar lakrimal jadi di superolateral
+	- paling sering sbg kompli dari morbili pada anak
+	- dx:
+		- anel test --> + krn masalahnya bkn di kantus
+			- masukin cairan misal nacl dari sudut medial mata, harusnya kan mengalir ke bawah ke mulut, jd terasa di mulut jadi itu disebut + klo normal.
+				- klo ga kerasa cairannya di mulut, berarti negatif, bs stenosis
+		- tes regurgitasi --> - karena masalahnya bkn di kantus
+			- kita pencet daerah antara kantus sm hidung (yg mana berisi saluran drainase air mata); klo dia ada stenosis, kan numpuk tuh jd klo dipencet bakal kedorong balik i.e. regurgitasi ke mata lagi -> so + kalau ada stenosis etc.
+				- negatif kalo normal.
+	- tx: simtomatik, AB klo indikasi bakteri
+- dakriosistitis
+	- = saluran yg di drainase medial/kantus
+	- bakteri: S au, pneumo
+	- inflamasi +
+	- dx:
+		- anel -, regurg +
+	- tx:
+		- AB sistemik
+			- **amoksiklav oral 3x500mg**
+				- -> knp oral krn klo tetes, ada kemungkinan jg ga nyampe klo yg inflamasi di salurannya bikin obstruksi jg kaya stenosis
+- dakriostenosis
+	- sempit
+	- kongenital, atau acquired ec trauma
+	- inflamasi -, epifora (mata berair terus menerus)
+	- dx: regur +, anel -
+	- tx
+		- kongenital:
+			- <12 bln: obs./probing (saluran matanya dimasase dsb biar kebuka)
+			- >12 bln: probing oleh spesialis
+		- acquired: dakriosistorinostomi (rekonstruksi saluran air mata)
+#### konjungtivitis
+- rx konjungtiva:
+	- folikuler: dari jaringan limfoid, pada inf virus dan klamidia
+- bakterial
+	
+#### kelainan palpebra
+- penggulungan palpebra
+	- entropion = ke dalem
+		- et: involusional (sel jaringan ikat makin kendor), spastik akut, sikatrik, kongenital
+		- tx
+			- awal/tambahan (?): artificial tears klo dia jd kebuka trs
+			- tepat: rekonstruksi palpebra
+	- ektropion = ke luar
+		- et: involusional, mekanikal (xantelasma, ...), paralisis n 7, kongenital
+		- tx
+			- awal/tambahan (?): artificial tears klo dia jd kebuka trs
+			- tepat: rekonstruksi palpebra
+- perlekatan
+	- simblefaron (sim = menyatu)
+		- perlekatan konj palpebra dan bulbi
+		- et: trauma, infeksi, rx obat
+		- GBM terbatas, diplopia, lagoftalmos
+		- tx
+			- awal: artificial tears
+			- tepat: bedah simblefarektomi
+	- ankiloblefaron (ankilo = lengket)
+		- palpebra superior nempel inferior
+		- et: blefaritis ulseratif, kongenital, trauma
+		- tx: eksisi dan separasi palpebra
+- gangguan gerak volunter kelopak mata
+	- lagoftalmos
+		- lago = kelinci krn dl org mikir kelinci matanya terbuka terus
+		- -> tdk bs nutup sempurna
+			- air mata nguap mulu -> **artificial tears**
+			- tx: AB profilaksis tp ga rutin
+		- paralisis n 7
+	- ptosis
+		- artinya jatuh -> gbs buka optimal
+			- gabisa dapet input optimal klo ptosis nutupin pupil
+				- krn kekurangan stimulus utk berkembang, jadi ambliopia (klo anak2 terutama)
+		- paralisis N 3
+		- tx: koreksi bedah
+- epikantus
+	- = di atas kantus
+		- ada kulit berlebih/tambahan di epikantus
+		- -> 
+#### keratitis
+- keratitis
+	- trias: foto fobia, epifora (air mata berlebih), blefarospasme
+	- et
+		- bakteri
+			- rf: ga lepas lensa kontak
+			- s au, s pneu
+				- ulkus oval
+			- pseudomonas
+				- ulkus ireguler, 
+				- fluoresens mukopurulen hijau
+			- gonore
+			- pp: pewarnaan gram
+			- tx: kloram 1% salep 3x1
+		- viral
+			- rf: imun kompromais
+			- HSV
+				- lesi vesikular periorbital, limfadenopati preaurikular
+				- fluoresens: lesi dendritik
+					- krn kena sarafnya jd bentuk kaya dendrit
+					- ada **terminal bulb** jd ujung sarafnya kaya melendung
+				- tx: acy 5x400, 7 hr
+			- VZV
+				- lesi dermatomal
+				- Hutchinson's sign (di hidung)
+				- fluoresens: lesi pseudodendritik
+					- sbnrnya bkn kena saraf tp di sekitarnya
+					- gada terminal bulb
+				- tx: 5x800, 7 hr
+		- jamur
+			- rf: kena tanaman
+			- aspergillus
+				- feathery like app
+				- natamycin 5% 1 tetes per 2 jam ("ANAS")
+			- candida
+				- wessely ring
+				- lesi satelit
+				- amphotericin B 1.5%, 1 tetes per jam ("CAMPOS")
+		- protozoa
+			- rf: air kotor
+			- acanthamoeba
+				- tx: PHMB 0.02% atau hexamidine 0.1%
+- tes fluoresens vs seidel
+	- fluoresens
+		- semua mata dicover fluoresens -> dibilas -> kalau ada abrasi, daerah itu akan retain si fluoresensnya dan berpendar
+	- seidel
+		- semua mata dicover fluoresens -> dibiarin aja -> kalau kornea tdk intak, aqueous humor bocor dan kelihat spt waterfall
+- ulkus kornea
+	- kornea ga intak. seidel +.
+	- tx: AB dan rujuk. krn bs buta permanen.
+- uveitis
+	- uveitis anterior
+		- iritis, iridosiklitis, siklitis anterior
+		- nyeri terutama malam hari, mata merah, fotofobia, blefarospasme, turun visus
+		- kornea: **keratic precipitation**
+		- chamber anterior: **tyndall phenomenon** (tampak flare), hipopion (nanah)
+		- pada iris: **Koeppe's nodule** (di tepi), **busacca's nodule** (di anterior iris)
+		- tx: steroid topikal: **prednisolon asetat 1%, 1-2 tts per 1-2 jam**
+	- uveitis intermediate
+		- pars planitis, siklitis posterior
+		- floaters, fotofobia, pandangan kabur, mata merah -/minimal
+		- di bagian tengah ada sel2 radang yg mengambang2 jadi spt **snowball** app dan lama2 jatuh gravitasi dan numpuk di bawah jadi **snowbanking**
+		- tx: ks oral, injeksi posterior
+	- uveitis posterior
+		- koroiditis, korioretinitis, retinokoroiditis, retinitis, neuroretinitis
+		- turun visus, floaters, fotopsia, metamorphopsia, scotoma
+		- opasitas viskus meningkat (jd keruh), patch choroiditis
+		- tx: biasanya autoimun jd either imunosupresan atau ks intraokular
+#### glaukoma
+- glaukoma
+	- definisi: defek lapang pandang ireversibel dg cup disk ratio (CDR) > 0.5
+		- tdk harus ada peningkatan TIO. krn bs ada yg ocular htn (tanpa turun visus), maupun normotensive glaukoma
+	- temuan funduskopi
+		- Nasalisasi: central blood vessels di daerah cup keteken ke arah nasal
+		- Bayonetting -> rim bukaan cup nukik gt jd saraf dsb nukik jg
+		- CDR > 0.5
+		- Lamina cribrosa exposed krn menipis
+	- jenis
+		- kongenital
+			- Haab striae = kaya stretch mark jaringan ikat mata krn masih lemah jaringan ikatnya
+			- buftalmos = bola mata membesar
+		- acquired
+			- **closed** angle
+				- akut, turun visus mendadak, mual muntah
+				- shadow test +
+				- tx awal:
+					- **carbonic anhydrase inhibitor** (menurunkan produksi via inhibisi karbonik anhidrase):
+						- **asetazolamid 500 mg, lanjut 4x250mg per hari**
+					- **b blocker**:
+						- **timolol maleat 5%, 2x1 tts per hari**
+				- tx definitif: bedah mata
+			- **open** angle
+				- et: trabekular meshwork tersumbat misal serpihan katarak, atau akibat penggunaan ks topikal jangka panjang
+				- tx:
+					- tx awal: **timolol maleate 0.25-0.5%, 1-2x/hari**
+					- DoC: **prostaglandin analog: latanoprost 0.005% 1x/hari** (meremodel dan melegakan trab mesh)
+					- other: beta blocker (timolol)
+					- definitif: trabekulektomi (bl tdk respon obat)
+		- sekunder
+			- fakolitik -> sumbet trab mesh
+			- lens particle glaucoma -> lensa pecah akibat trauma, jd sumbet trab mesh
+			- fakoanafilaktik/antigenik -> pas intraoperasi, protein dalem lensa berinteraksi dengan sel imun luar shg dikira benda asing
+			- fakomorfik -> lensa bengkak jd maju bgt, biasa pada katarak imatur
+			- steroid induced -> trab mesh tersumbat lama2
+#### kelainan refraksi
+
+- miopia
+	- lensa axial elongation jd refractive power menurun jadi bayangan jatuh di depan retina
+	- klasif
+		- sedang -3.25 sd -6
+			- brti ringan -0.25 sd -3.0
+			- berat di atas -6.0
+	- dx: snellen chart, pin hole
+		- cari lensa sferis yg 6/6, klo ada bbrp, pilih yang terkecil
+- hipermetropia
+	- lensa axial shortening jd refractive power berlebih jadi bayangan jatuh di blkg retina.
+		- makanya benda jauh "compensate" that (imagine)
+	- klasif
+		- sedang +2.25 sd +5.0
+			- brti ringan +0.25 sd +2.0
+			- berat di atas +5.0
+	- dx: snellen chart
+		- cari lensa sferis yg bisa dapet 6/6, tp klo ada bbrp lensa yg 6/6, ambil yg **paling besar**
+- astigmatisme
+	- kornea ato lensa ada lengkungan dsb shg refraksi tdk seragam shg ada lebij dari 1 titik fokus
+	- klasif
+		- review: resep kacamata = S C A
+			- sferis (miopia/hipermetropia)
+				- bs +/-
+					- klo + brti hiper klo - mio
+			- cyllindrical (astigmatisme)
+				- bs +/-
+			- axis (derajat astigmatisme)
+				- ga nentuin dx cuma utk resep kcmt aja
+		- C doang = **as. simpleks**
+		- S C sama2 -/+ = **astigmatisme kompleks/kompositus**
+		- S C beda yg satu - yg satu + either way:
+			- S = C = **as. simpleks**
+			- S > C = **as. kompleks/kompositus**
+			- S < C = **as. mixed/mixtus**
+	- tx: lensa silinder, LASIK
+- presbiopia
+	- **akomodasi mata berkurang** sesuai meningkatnya umur, akibat perubahan keseimbangan antara elastisitas matriks lensa dan kapsul shg lensa jadi cembung 
+	- resep (start dari **40 th**; tiap nambah 5 th maka resep tambah **0.5** D), tp maks-nya di 60 th, jd klo lebih dari itu ngikut yg 60 th. **dibuletin ke bawah** jd misal 54 th brti masuk 50 th.
+		- 40 th +1.0 D
+		- 45 th +1.5 D
+		- 50 th +2.0 D
+		- 55 th +2.5 D
+		- 60 th +3.0 D
+- anisometropia
+	- perbedaan kekuatan refraksi >1.0 D antara OD OS
+	- et:
+	- dx: HAM
+		- Hipermetropia, perbedaan >1.00
+		- Astigmatisma, >1.50
+		- Miopia, >2.00
+- antimetropia
+	- satu mata miopi satu hipermetropia
+- ambliopia
+	- mata malas
+	- RF: ptosis pd anak, anisometro (krn bergantung sm mata yg sehat), strabismus
+	- tx: occluding the good eye
+### catatan sendiri
 - mata
 	- hordeolum
 		- kompres hangat 4-6x sehari selama 15 menit, mata tertutup
@@ -1771,9 +2031,32 @@ summary obat anak
 	- [[sifilis laten]] (...)
 	- tx
 		- ![[Pasted image 20260709075923.png]]
-- [[kusta]]
+### [[kusta]]
+- M. leprae menyerang sel Schwann -> kerusakan saraf perifer; respon imun menentukan bentuk:
+	- tuberkuloid (Th1, granuloma kuat)
+	- lepromatous (Th2, imun lemah, lesi luas)
+- klasif
 	- ![[Pasted image 20260709075547.png]]
-	- ![[Pasted image 20260709075558.png]]
+	- WHO: ![[Pasted image 20261130070637.png]]
+	- Ridley-Jopling
+		- TT (tuberkuloid)
+		- BT (borderline tuberkuloid)
+		- BB (borderline)
+		- BL (borderline lepromatosa)
+		- LL (lepromatosa)
+- tx
+	- WHO
+	  ![[Pasted image 20260709075558.png]]
+		- PB ≤5 lesi: rif + dapson (6 bln)
+		- MB >5 lesi: rif + klofazimin + dapson (12 bln)
+		- rx lepra tipe 1: KS
+		- rx lepra tipe 2: ks + klofazimin
+		- edukasi, cegah kecacatan, rehab
+- dx: minimal 1 dari 3 krit:
+	- lesi kulit hipopigmen/eritem + mati rasa
+	- penebalan saraf perifer dg gg sensorik/motorik/otonom (kulit kering/anhidrosis, retak, edem, pertumbuhan rambut terganggu, dsb)
+	- slit-skin smear (BTA): dari cuping telinga dan lesi kulit
+
 - [[pityriasis rosea]]
 	- keywords: [[herald patch]], collarete, christmas tree
 - [[urticaria]] --> klasif urtikaria EEACI 2013, 2018
@@ -1791,6 +2074,29 @@ summary obat anak
 			- aquagenic u.
 			- cholinergic u.
 			- contact u.
+### ulkus dan bubo kelamin
+- chancre/sifilis = ulkus durum
+	- Treponema pallidum
+	- tdk nyeri, bersih, batas tegas
+	- limfadenopati tdk nyeri, non supuratif, bilateral
+	- tx: PENIS BaPak DOER
+		- PENISilin Benzatin 2,4 jt IU IM SD
+		- PENISilin Prokain 600.1000 IU/hari selama 10 hari
+		- DOksisiklin 2x100 mg PO 30 hari
+		- ERitromisin 4x500 mg PO 30 hari
+- chancroid = ulkus molle
+	- Haemophilus ducreyi
+	- nyeri, dasar kotor, batas tdk tegas
+	- limfadenopati nyeri tekan, bilateral
+	- tx: "SEAS" (school of fish in the seas)
+		- Siprofloksasin 2x500 mg PO 3 hari
+		- Eritromisin 4x500 mg PO 7 hari
+		- Azitromisin 1 gr SD PO
+		- Seftriakson 250 mg IM SD
+- herpes genitalis
+	- HHV 2
+	- vesikobulosa, nyeri, demam
+	- limfadenopati nyeri tekan, regional, supuratif
 ## hematoimunologi
 ## endokrin
 - [[hyperthyroidism]] -> [[thyrotoxicosis]]
@@ -2506,6 +2812,80 @@ summary obat anak
 ## bedah
 - apendisitis akut (chatgpt)
 	- AB perioperatif: seftri + metronidazol utk cover gram negatif dan anaerob.
+### bedah anak
+#### intususepsi
+- invaginasi bagian distal ke proksimal (?) intinya ngelipet gt lah
+	- bagian yg kelipet jadi tekanan tinggi -> hipoksia -> nyeri dan ada jaringan yg terkikis nyampur dg feses jadi red currant jelly stool
+		- trias: **muntah, nyeri perut, currant jelly stool**
+	- kalo RT jadi kaya porsio
+	- USG target sign/bullseye sign
+- tx: awal FIDAR (?), definitif operatif
+#### volvulus
+- usus muter2
+	- anak: muntah hijau, malabsorpsi, gagal tumbuh, obstruksi, GERD
+	- dewasa: nyeri intermiten pada perut, mual, muntah
+- lokasi:
+	- midgut volvulus
+		- di usus2 kecil -> **corkscrew** app (barium enema)
+	- sigmoid volvulus
+		- di usus gede sigmoid -> **coffee bean sign** 
+### bedah uro
+- fimosis = preputium tdk dapat ditarik ke belakang, sempit, menggembung saat kencing, atau kotoran/sperma bs numpuk
+	- tx: sirkumsisi elektif
+- parafimosis = preputium terperangkap di belakang jd nyangkut/nyekek batang penis jd nyeri atau bahkan nekrosis krn hipoksia
+	- tx: kompres dingin utk minimalkan edema
+		- dorsumsisi (dorsal slit) cito 
+- hipospadia
+	- trias = (1) OUE di bagian ventral; biasanya preputium akan berlebihan di bagian dorsal jd (2) dorsal hood; dan akan ada fibrosis sehingga bentuk penis jadi bengkok gt (3) chordee namanya
+- epispadia
+	- OUE di dorsal
+- hipospadia & epispadia = KI sunat
+- priapismus = ereksi terus menerus tanpa stimulasi seksual, lebih dari 4 jam
+	- ada yg
+		- high flow (non iskemik) -> biasanya krn trauma, jd ereksinya karena flow pendarahan di dalam terus menerus
+			- tx: obs + kompres dingin -> rujuk
+		- low flow (iskemik) -> biasanya krn viagra, ato sickle cell jd sel sabitnya menyumbat vena balik jadi ereksi terus
+			- tx: awal aspirasi intrakavernosa, kl blm bs juga injek fenilefrin (vaskon) supaya vaskularisasi berkurang jd mengurangi ereksi; lalu rujuk kl blm jg
+#### pembesaran skrotum
+- varikokel
+	- = varises i.e. dilatasi abnormal dr vena pleksus pampiniformis akibat gg aliran darah balik vena spermatika
+	- RF: sering berdiri, angkat berat beban
+	- tanda: bag of worms di atas skrotum
+	- grade
+		- 1 = harus valsalva dulu (batuk) baru teraba
+		- 2 = teraba tanpa valsalva
+		- 3 = inspeksi jg keliatan
+	- pp: USG doppler, analisis semen krn risiko infertilitas
+- hidrokel
+	- = kegagalan obliterasi prosesus vaginalis (kaya hernia inguinal jg asalnya gitu), jd cairan masuk dari situ, menumpuklah
+	- pp: transluminasi positif, gold USG
+	- asimtomatis
+	- tx: indikasi kosmetik, klo trlu besar jd menekan pembuluh darah, ato mengganggu sehari2
+- spermatokel
+	- sperma kan normalnya disimpen di testis, abistu ke epididimis -> vas deferens -> penis
+	- tp klo vasektomi, kan vas deferensnya keblok tuh, jd akumulasi. normalnya dia lama2 diserap lagi tubuh, sperma itu. tp pd bbrp orang ga. jadi numpuk di **epididimis**
+	- transluminasi positif tp hanya di bagian epididimis i.e. bagian  posterosuperior dari testis
+	- tx: aspirasi sperma
+- undescended testis = kripto-orkidismus
+	- testis kan turun dari abdomen dg bantuan hormon androgen, ke skrotum. jd gangguan hormon. tp masih sesuai alur kanalis inguinalis.
+	- tx: konservatif sampe usia 6 bln, kl blm turun sendiri, maka operasi sblm usia 12 bln klo kelamaan nnt infertil
+- testis ektopik
+	- keluar dari kanalis inguinalis
+	- tx: operasi
+- testis retraktil
+	- testis normalnya digantung oleh otot kremaster, yg klo udara dingin akan naikin testis itu. pada kondisi ini, kremasternya hiperaktif jd naik turun2 terus ato kadang ada kdg gaada -> tp ga masalah krn yg penting udh turun ke bawah
+- torsio testis
+	- semua hal yg menggantung testis berputar/melnitir -> jd testis yg kena lebih tinggi
+		- jd nyeri, refleks kremaster hilang krn kepelintir/kompresi
+	- tx:
+		- awal: detorsi manual, hanya boleh bila ada doppler ultrasound dan <6 jam (krn tdk menyelesaikan masalah, cm mengurai sementara)
+		- onset <6 jam = orchidopexy (dibuka ikatannya)
+		- onset >6 jam = orchidectomy (diangkat testisnya krn udh ga viabel )
+- orkitis
+	- radang di bagian yg menggantung testis
+	- pemeriksaan **phren**: posisi berdiri; angkat testis, normalnya kan tekanan yg menggantung itu akan berkurang, jd klo **pada orkitis fren tes + yaitu nyeri berkurang**
+		- tp pada torsio, mo digimanain juga ga ngaruh nyerinya. i.e. **fren test negatif**
+-  
 ### fraktur
 - fraktur ekstremitas, ronsennya "rule of 2": 2 sisi (kanan kiri/yg fraktur dan yg normal); 2 waktu (sblm dan sesudah terapi); 2 sendi (misal fraktur humerus berarti fotonya melewati sendi bahu dan siku)
 - klasifikasi fraktur terbuka Gustilo-Anderson

@@ -212,3 +212,18 @@
 	- sementara klo SVT/AVNRT, kuncinya mem-block Ca krn dia Ca dependent atau block beta adrenoseptor, thus pilihannya class II (b blocker), class IV (CCB)
 		- dan especially AVNRT, bagusnya adenosine -> tp krn AV juga penting pada SVT utk cegah ventricular response rate, maupun pada VT/VF/flutter untuk eliminate itself if it's response rate dari SVT, jadi dipake juga di semua ini. (oh sm vagal manu jg inhibit AV node makanya sejajar sama obat2 AV)
 			- OHHH apakah klo WCT monomorfik reguler berarti = ventricular response rate dari SVT? sehingga dipake adenosine? sementara klo polimorfik ga pake adenosine krn lebih ke pure ventrikular jadi lgsg lido/amio tadi?
+
+
+# catatan dr sendy 26/11/2026
+- di indonesia ngga ada adenosin dan pemberiannya emg harus cepet jadi misal three way satu adenosine satu NS lgsg flush gitu
+- mencet kardioversi sinkron nanti otomatis keluarnya pas abis gelombang P
+- 5H5T (reversible causes) ingat
+- vagal perlu waktu jd misal 30-60 detik
+	- atau valsalva
+- sedasi kardioversi pake midazolam itu ajah
+- obat taki
+	- rate control: biso, digo
+	- rhythm control
+	- yg plg sering krn amiodaron krn yg lain tidak ada.
+- defib kita sendiri yg ngeliat VT/VF dsbnya
+
